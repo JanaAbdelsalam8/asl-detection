@@ -1,0 +1,11 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+Pillow
+torch
+torchvision
+pandas
+matplotlib
+seaborn
+PyYAML

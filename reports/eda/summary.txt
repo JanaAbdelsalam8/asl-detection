@@ -1,0 +1,25 @@
+Classes (26): ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+[Step 1] train: 1203 images
+[Step 1] valid: 429 images
+[Step 1] test: 582 images
+[Step 1] total boxes: 2235
+[Step 1] unique image sizes: 1
+             cls         xc         yc          w          h       area
+count  2235.0000  2235.0000  2235.0000  2235.0000  2235.0000  2235.0000
+mean     12.2497     0.4970     0.5482     0.5671     0.5358     0.3169
+std       7.5167     0.1029     0.0923     0.1588     0.1664     0.1574
+min       0.0000     0.0000     0.2219     0.0328     0.1391     0.0227
+25%       6.0000     0.4336     0.4883     0.4516     0.4109     0.1976
+50%      12.0000     0.4992     0.5500     0.5547     0.5195     0.2955
+75%      19.0000     0.5633     0.6055     0.6781     0.6445     0.4064
+max      25.0000     0.9656     0.9656     1.0000     0.9906     0.9072
+[Step 2] duplicate images: 0 (0.00%)
+[Step 2] duplicate groups crossing splits (data leakage): 0
+[Step 3] train: {}
+[Step 3] valid: {}
+[Step 3] test: {}
+[Step 3] Rule: if <5% bad files -> delete them; otherwise investigate the labelling.
+[Step 4] box-area outliers (IQR): 34 (1.52%)
+[Step 4] <5% -> retained (very close / far hand shots are valid).
+[Step 6] max/min class ratio in train: 6.91 | rarest class share: 0.91%
+[Step 6] IMBALANCED -> oversample rare classes (duplicate their images) or add data.
